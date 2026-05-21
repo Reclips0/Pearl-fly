@@ -1,0 +1,1 @@
+execute if entity @e[type=minecraft:ender_pearl] run execute at @e[type=minecraft:ender_pearl] run ride @p mount @e[type=minecraft:ender_pearl,limit=1]
